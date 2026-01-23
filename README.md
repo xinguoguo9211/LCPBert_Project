@@ -34,3 +34,5 @@ CUDA Version: 11.4
 transformers version：4.24.0
 
 torch version：1.12.1
+
+
