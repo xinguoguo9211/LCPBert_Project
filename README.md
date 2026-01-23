@@ -62,6 +62,14 @@ python scripts/train.py
 Calculate LCRI scores for test samples
 python scripts/predict.py
 
+Learning rates per length
+
+Batch sizes
+
+Number of epochs
+
+Early stopping criteria
+
 ## 4. Output
 The prediction script generates:
 
@@ -70,3 +78,20 @@ results/lcri_predictions.csv: Summary LCRI scores for all samples
 results/predictions/detailed_predictions_*.csv: Detailed predictions per sample
 
 Individual model checkpoints in models/{length}/
+
+## Input Format
+- CDR3 sequences must be 11-20 amino acids in length
+
+- Training data should be balanced or weighted appropriately
+
+- Test data requires count column for frequency calculation
+
+## Pre-trained Models
+The project uses ProtBERT (Rostlab/prot_bert) as the base model. Download it before training.
+
+
+
+
+
+
+
