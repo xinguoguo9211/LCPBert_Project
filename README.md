@@ -35,4 +35,13 @@ transformers version：4.24.0
 
 torch version：1.12.1
 
+## 1. Data Preparation
+Prepare your data in CSV format with the following columns:
 
+cdr3aa: CDR3 amino acid sequence
+
+len: Sequence length (optional, auto-calculated)
+
+label: Binary label (0: non-lung cancer, 1: lung cancer)
+
+dataset: "train" or "valid"
