@@ -47,8 +47,11 @@ label: Binary label (0: non-lung cancer, 1: lung cancer)
 dataset: "train" or "valid"
 
 Example format:
+
 cdr3aa,len,label,dataset
+
 CASSLGQGYEQYF,13,1,train
+
 CASSQDRLGKNIQYF,15,0,valid
 
 ## 2. Model Training
