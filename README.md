@@ -8,6 +8,26 @@ LCPBert is a deep learning framework that fine-tunes the ProtBERT protein langua
 - Calculates LCRI scores based on predicted probabilities and TCR frequencies
 - Includes comprehensive training and prediction pipelines
 
+
+## LCPBert_Project/
+├── data/
+
+│ ├── Example.csv # Training/validation data
+
+│ └── test_files/ # Test data
+
+├── scripts/
+
+│ ├── LCPBert.py # Main training script
+
+│ └── LCRI.py # LCRI calculation script
+
+├── models/ # Trained models (not tracked)
+
+├── requirements.txt # Python dependencies
+
+└── README.md # This file
+
 ## Development environment:
 Python 3.10.14
 
