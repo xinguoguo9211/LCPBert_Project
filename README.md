@@ -51,6 +51,19 @@ cdr3aa,len,label,dataset
 CASSLGQGYEQYF,13,1,train
 CASSQDRLGKNIQYF,15,0,valid
 
-## Model Training
-# Train models for all CDR3 lengths (11-20)
+## 2. Model Training
+Train models for all CDR3 lengths (11-20)
 python scripts/train.py
+
+## 3. Prediction
+Calculate LCRI scores for test samples
+python scripts/predict.py
+
+## 4. Output
+The prediction script generates:
+
+results/lcri_predictions.csv: Summary LCRI scores for all samples
+
+results/predictions/detailed_predictions_*.csv: Detailed predictions per sample
+
+Individual model checkpoints in models/{length}/
