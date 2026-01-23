@@ -10,6 +10,9 @@ LCPBert is a deep learning framework that fine-tunes the ProtBERT protein langua
 
 ## Development environment:
 Python 3.10.14
+
 CUDA Version: 11.4
+
 transformers version：4.24.0
+
 torch version：1.12.1
