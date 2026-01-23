@@ -22,8 +22,6 @@ LCPBert is a deep learning framework that fine-tunes the ProtBERT protein langua
 
 │ └── LCRI.py # LCRI calculation script
 
-├── models/ # Trained models (not tracked)
-
 ├── requirements.txt # Python dependencies
 
 └── README.md # This file
