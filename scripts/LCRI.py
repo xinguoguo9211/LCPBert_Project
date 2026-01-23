@@ -14,16 +14,16 @@ from tqdm import tqdm
 
 # Model paths for each CDR3 length
 MODEL_PATHS = {
-    11: '../models/11/Prot_bert_models_during_training/Prot_bert_finetuning',
-    12: '../models/12/Prot_bert_models_during_training/Prot_bert_finetuning',
-    13: '../models/13/Prot_bert_models_during_training/Prot_bert_finetuning',
-    14: '../models/14/Prot_bert_models_during_training/Prot_bert_finetuning',
-    15: '../models/15/Prot_bert_models_during_training/Prot_bert_finetuning',
-    16: '../models/16/Prot_bert_models_during_training/Prot_bert_finetuning',
-    17: '../models/17/Prot_bert_models_during_training/Prot_bert_finetuning',
-    18: '../models/18/Prot_bert_models_during_training/Prot_bert_finetuning',
-    19: '../models/19/Prot_bert_models_during_training/Prot_bert_finetuning',
-    20: '../models/20/Prot_bert_models_during_training/Prot_bert_finetuning'
+    11: 'path/models/11/Prot_bert_models_during_training/Prot_bert_finetuning',
+    12: 'path/models/12/Prot_bert_models_during_training/Prot_bert_finetuning',
+    13: 'path/models/13/Prot_bert_models_during_training/Prot_bert_finetuning',
+    14: 'path/models/14/Prot_bert_models_during_training/Prot_bert_finetuning',
+    15: 'path/models/15/Prot_bert_models_during_training/Prot_bert_finetuning',
+    16: 'path/models/16/Prot_bert_models_during_training/Prot_bert_finetuning',
+    17: 'path/models/17/Prot_bert_models_during_training/Prot_bert_finetuning',
+    18: 'path/models/18/Prot_bert_models_during_training/Prot_bert_finetuning',
+    19: 'path/models/19/Prot_bert_models_during_training/Prot_bert_finetuning',
+    20: 'path/models/20/Prot_bert_models_during_training/Prot_bert_finetuning'
 }
 
 # Optimal cutoff values for each length
@@ -280,4 +280,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
